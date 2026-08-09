@@ -18,6 +18,7 @@ import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import type { Project } from '../types';
 import proImage from '../assets/pro.png';
+import proImage2 from '../assets/krishna.png';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -33,6 +34,15 @@ const Projects: React.FC = () => {
       image: proImage,
       githubUrl: 'https://github.com/Dhairya-911/todo-List-website',
       liveUrl: 'https://todo-list-website-lime.vercel.app/',
+    },
+       {
+      id: 2,
+      title: 'Krishna Photography',
+      description: 'A responsive photography portfolio website with image galleries and contact forms.',
+      description: 'NOTE: This Website still under development.',
+      technologies: ['React', 'JavaScript', 'GSAP', 'Anime.js', 'HTML5', 'Cors', 'TypeScript', 'Node.js', 'MongoDB', 'Express', 'Material-UI'],
+      image: proImage2,
+      liveUrl: 'https://vedang-portfolio.vercel.app/',
     },
   ];
 
