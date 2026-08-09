@@ -38,7 +38,6 @@ const Projects: React.FC = () => {
        {
       id: 2,
       title: 'Krishna Photography',
-      description: 'A responsive photography portfolio website with image galleries and contact forms.',
       description: 'NOTE: This Website still under development.',
       technologies: ['React', 'JavaScript', 'GSAP', 'Anime.js', 'HTML5', 'Cors', 'TypeScript', 'Node.js', 'MongoDB', 'Express', 'Material-UI'],
       image: proImage2,
